@@ -1,0 +1,4 @@
+{
+  "name": "airflint",
+  "install": "bash .cursor/install.sh"
+}
