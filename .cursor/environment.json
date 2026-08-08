@@ -1,7 +1,4 @@
 {
   "name": "airflint",
-  "build": {
-    "dockerfile": "Dockerfile"
-  },
-  "install": "poetry install --no-interaction"
+  "install": "bash .cursor/install.sh"
 }
